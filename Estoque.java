@@ -1,4 +1,6 @@
 import java.util.ArrayList;
+import java.util.Collection;
+import java.util.Collections;
 
 public class Estoque {
     ArrayList<Produto> produtos = new ArrayList<>();
@@ -18,6 +20,16 @@ public class Estoque {
             }
                 System.out.println("Produto NÃO encontrado");    
         }
+    }
+
+    public void encontrarProdutoMaisCaro() {
+        Produto produtoMaisCaro = new Produto ("nome", 0);
+        for(int i = 0; i < produtos.size(); i ++) {
+            if (produtos.get(i).getPreco() > produtoMaisCaro.getPreco()) {
+                produtoMaisCaro = produtos.get(i);                 
+            }
+        }
+        System.out.println("O produto mais caro do Estoque é : " + produtoMaisCaro);
     }
     
 }
