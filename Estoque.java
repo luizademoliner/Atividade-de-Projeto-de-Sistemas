@@ -6,5 +6,9 @@ public class Estoque {
     public void adicionaProdutos(Produto produto) {
         produtos.add(produto);
     }
+
+    public void listarProdutos(){
+        System.out.println(produtos);
+    }
     
 }
